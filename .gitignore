@@ -1,0 +1,15 @@
+# Gradle files
+**/build/
+**/.gradle/
+**/.gradle-tmp/
+**/gradle-app.setting
+**/*.gradle.user
+
+# IDE files
+**/.idea/
+**/*.iml
+**/local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
