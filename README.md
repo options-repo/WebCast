@@ -3,7 +3,7 @@
 Welcome to the open-source repository for WebCast, developer workspaces, and multi-project Android applications. 
 
 ## 👨‍💻 Developer Metadata
-- **Developed**: Himali Bhusal
+- **Developed by**: Himali Bhusal
 - **License**: Apache License 2.0 (see [LICENSE](LICENSE) for details)
 
 ---
